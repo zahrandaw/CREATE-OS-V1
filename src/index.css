@@ -1,0 +1,109 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Tajawal', 'Fira Code', sans-serif;
+  --font-mono: 'Fira Code', 'Tajawal', monospace;
+  --font-serif: 'IBM Plex Serif', 'Tajawal', serif;
+}
+
+:root {
+  --default-font-family: 'Tajawal', 'Fira Code', sans-serif;
+  --default-mono-font-family: 'Fira Code', 'Tajawal', monospace;
+  --font-display-ar: 'Changa', 'Tajawal', sans-serif;
+  --font-display-en: 'Josefin Sans', 'Tajawal', sans-serif;
+  --font-serif-en: 'IBM Plex Serif', Georgia, serif;
+  --font-pixel-en: 'Press Start 2P', monospace;
+  --font-body-ar: 'Tajawal', 'Fira Code', sans-serif;
+  --font-body-en: 'Fira Code', 'Tajawal', monospace;
+
+  --os-bg: #000000;
+  --os-surface: #0A0A0A;
+  --os-text: #FFFFFF;
+  --os-muted: #888888;
+  --os-border: #1E1E1E;
+  --os-accent: #FFFFFF;
+  --os-radius: 0px;
+}
+
+html[lang="ar"],
+html[lang="ar"] body {
+  font-family: var(--font-body-ar) !important;
+  line-height: 1.75;
+}
+
+html[lang="en"],
+html[lang="en"] body {
+  font-family: var(--font-body-en) !important;
+  line-height: 1.6;
+}
+
+button,
+input,
+textarea,
+select,
+optgroup,
+code,
+pre,
+kbd,
+samp {
+  font-family: inherit !important;
+}
+
+.font-display-ar {
+  font-family: var(--font-display-ar) !important;
+}
+
+.font-display-en {
+  font-family: var(--font-display-en) !important;
+}
+
+.font-serif-en {
+  font-family: var(--font-serif-en) !important;
+}
+
+.font-pixel {
+  font-family: var(--font-pixel-en) !important;
+  direction: ltr;
+  unicode-bidi: isolate;
+}
+
+.font-mono-en {
+  font-family: var(--font-body-en) !important;
+}
+
+.font-latin-code {
+  font-family: var(--font-body-en) !important;
+  direction: ltr;
+  unicode-bidi: isolate;
+}
+
+.font-body-ar {
+  font-family: var(--font-body-ar) !important;
+}
+
+/* Minimal hairline scrollbars — zero decorative chrome */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #2A2A2A transparent;
+}
+
+*::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+
+*::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+*::-webkit-scrollbar-thumb {
+  background: #2A2A2A;
+}
+
+/* Focus outline discipline */
+button:focus-visible,
+textarea:focus-visible,
+input:focus-visible {
+  outline: 1px solid currentColor;
+  outline-offset: 2px;
+}

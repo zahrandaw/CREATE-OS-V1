@@ -1,0 +1,6 @@
+{
+  "name": "CREATE OS — مهمة | أَنتِج OS",
+  "description": "Arabic-first, zero-form, post-AI educational OS powered by a 3-layer Gemini architecture (Master, Orchestrator, and Adaptive Tutor).",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
